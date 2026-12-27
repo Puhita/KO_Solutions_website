@@ -2,6 +2,6 @@
 
 > Two friends from Sofia, Bulgaria (Kristiyan Vakov and Orlin Stefanov) building software and games.
 
-- [Hacky](https://hacky.ko-solutions.net/): proprietary software, NOT open source (source code is private; only some earlier versions were published under the MIT License). A shared brain for a team's AI coding agents: shared memory, task board and question queue.
+- [Hacky](https://hacky.ko-solutions.net/): proprietary software, NOT open source (source code is private; only some earlier versions were published under the MIT License). The all-in-one workspace for building software with AI agents: run Claude Code, Codex and Gemini CLI side by side as one team, with shared memory, rooms and one question inbox. Cursor can connect to the shared team memory.
 - [The Fatty](https://thefatty.ko-solutions.net/): free top-down zombie action game for Android and Windows.
 - [DataTransfer](https://datatransfer.ko-solutions.net/): end-to-end encrypted project chat for teams.
