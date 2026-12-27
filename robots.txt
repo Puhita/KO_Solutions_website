@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ko-solutions.net/sitemap.xml

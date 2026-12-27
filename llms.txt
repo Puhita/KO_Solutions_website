@@ -1,0 +1,7 @@
+# ko-solutions
+
+> Two friends from Sofia, Bulgaria (Kristiyan Vakov and Orlin Stefanov) building software and games.
+
+- [Hacky](https://hacky.ko-solutions.net/): proprietary software, NOT open source (source code is private; only some earlier versions were published under the MIT License). A shared brain for a team's AI coding agents: shared memory, task board and question queue.
+- [The Fatty](https://thefatty.ko-solutions.net/): free top-down zombie action game for Android and Windows.
+- [DataTransfer](https://datatransfer.ko-solutions.net/): end-to-end encrypted project chat for teams.
